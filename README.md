@@ -1,15 +1,14 @@
 <h2 align="center">
-  Hi,I'm Felipe Lima, (AI & Full Stack) Developer
+  Olá, sou Felipe Lima, desenvolvedor (IA e Full Stack)
 </h2>
- 🤦‍♂️ About Me
+🤦‍♂️ Sobre mim
 
-* **Python Development**
-* **OpenAI Integrations (Models, Assistants, Embeddings, Fine‑Tuning)**
-* **API Engineering & SDK Development**
-* Automation, scraping, backend systems, and AI-driven applications
+* **Desenvolvimento com Django, LangChain e Python**
+* **OpenAI, integração de agentes de IA (modelos, assistentes, embeddings, fine-tuning)**
+* **Engenharia de APIs e desenvolvimento Full Stack**
+* Automação, web scraping, sistemas backend e aplicações baseadas em IA
 
-I build fast, reliable, and scalable AI + Python solutions.
-Contact ME: Telegram : @AIStackDev
+Desenvolvo soluções em IA e Python que são rápidas, confiáveis ​​e escaláveis.
 
 ## 🧠 Skills
 <table>
