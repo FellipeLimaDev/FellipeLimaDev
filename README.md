@@ -1,5 +1,5 @@
 <h2 align="center">
-  Hi,I'm Nielsen Oliver, Python, Open AI, SDK expert
+  Hi,I'm Felipe Lima, (AI & Full Stack) Developer
 </h2>
  🤦‍♂️ About Me
 
