@@ -56,12 +56,6 @@ Meu trabalho envolve compreender os requisitos de cada projeto, definir a aborda
 
 `LLMs` `RAG` `AI Agents` `Embeddings` `Semantic Search` `Prompt Engineering` `Vector Databases`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-`Pinecone` `Chroma` `FAISS`
-
 #### ⚙️ Backend & Programming Languages
 
 <p>
@@ -81,8 +75,8 @@ Meu trabalho envolve compreender os requisitos de cada projeto, definir a aborda
 #### 🚀 SaaS & CMS Development
 
 <p>
-  <img src="https://img.shields.io/badge/SaaS_Development-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
+  <img src="https://img.icons8.com/fluency/96/cloud.png" height="65" alt="SaaS" />
+  <img src="https://skillicons.dev/icons?i=wordpress" height="65" alt="WordPress" />
 </p>
 
 `SaaS Applications` `Product Development` `WordPress` `CMS Development` `Custom Integrations` `Web Applications`
