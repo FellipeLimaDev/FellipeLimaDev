@@ -3,6 +3,10 @@
 </h2>
 🤦‍♂️ Sobre mim
 
+* **Possuo uma base sólida em linguagens de programação de baixo nível, incluindo Java, C++ e C#**
+* **Desenvolvi uma ampla gama de projetos profissionais nos setores de varejo, serviços de alimentação e educação, utilizando tecnologias como React, Next.js, Angular, Vue.js, Node.js, Laravel e Rust**
+* **Implemento processamento de dados e funcionalidades eficientes utilizando PostgreSQL, Redis, SQLite, MySQL e MongoDB**
+* **Tenho vasta experiência no desenvolvimento de diversos aplicativos móveis utilizando Android e Flutter, abrangendo áreas como transporte e geração de códigos QR **
 * **Desenvolvimento com Django, LangChain e Python**
 * **OpenAI, integração de agentes de IA (modelos, assistentes, embeddings, fine-tuning)**
 * **Engenharia de APIs e desenvolvimento Full Stack**
