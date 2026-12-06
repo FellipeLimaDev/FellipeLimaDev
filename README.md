@@ -21,6 +21,8 @@
   </a>
 </p>
 
+---
+
 ### 👨‍💻 Sobre mim
 
 Sou desenvolvedor de software com mais de 5 anos de experiência profissional, atuando no desenvolvimento de aplicações Full Stack, sistemas backend, plataformas SaaS e soluções de inteligência artificial.
