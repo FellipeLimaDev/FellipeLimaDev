@@ -1,5 +1,5 @@
 
-<h2 align="center">Olá, sou Felipe Lima 👋</h2>
+<h2 align="center">Olá, sou Felipe Do Nascimento Lima 👋</h2>
 
 <p align="center">
   <strong>AI Engineer & Full Stack Developer</strong><br/>
@@ -12,11 +12,11 @@
   <a href="mailto:felipenlimaprf@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/FellipeLimaDev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://wa.me/5588992919126">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/felipe-lima-6a0744322">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.tiktok.com/@felpslym">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
   </a>
   <a href="https://t.me/felpsbboy">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
@@ -24,19 +24,6 @@
   <a href="https://x.com/Dev_FelipeLima">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
-</p>
-
-<p align="center">
-  <a href="https://wa.me/5588992919126">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/felipe.n.lima/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.tiktok.com/@felpslym">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Discord-felps__lyma-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </p>
 
 ---
