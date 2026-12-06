@@ -103,14 +103,6 @@ Meu trabalho envolve compreender os requisitos de cada projeto, definir a aborda
 
 ---
 
-### 🎓 Education
-
-**Bachelor's Degree in Software Engineering**
-
-UniCesumar · 2018 – 2021
-
----
-
 <p align="center">
   <i>Building software, engineering AI solutions, and developing products that solve real business problems.</i>
 </p>
