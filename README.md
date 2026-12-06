@@ -1,51 +1,78 @@
-<h2 align="center">
-  Olá, sou Felipe Lima, desenvolvedor (IA e Full Stack)
-</h2>
-🤦‍♂️ Sobre mim
 
-* **Possuo uma base sólida em linguagens de programação de baixo nível, incluindo Java, C++ e C#**
-* **Desenvolvi uma ampla gama de projetos profissionais nos setores de varejo, serviços de alimentação e educação, utilizando tecnologias como React, Next.js, Angular, Vue.js, Node.js, Laravel e Rust**
-* **Implemento processamento de dados e funcionalidades eficientes utilizando PostgreSQL, Redis, SQLite, MySQL e MongoDB**
-* **Tenho vasta experiência no desenvolvimento de diversos aplicativos móveis utilizando Android e Flutter, abrangendo áreas como transporte e geração de códigos QR**
-* **Desenvolvimento com Django, LangChain e Python**
-* **OpenAI, integração de agentes de IA (modelos, assistentes, embeddings, fine-tuning)**
-* **Engenharia de APIs e desenvolvimento Full Stack**
-* Automação, web scraping, sistemas backend e aplicações baseadas em IA
+<h2 align="center">Olá, sou Felipe Lima 👋</h2>
 
-Desenvolvo soluções em IA e Python que são rápidas, confiáveis ​​e escaláveis.
+<p align="center">
+  <strong>AI Engineer & Full Stack Developer</strong><br/>
+  Python · Django · Go · TypeScript · Next.js · LLMs · RAG
+</p>
 
-## 🧠 Skills
-<table>
-  <tr>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/react-3-1175109.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/vue-282497.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/node-js-1174925.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/javascript-24-1174950.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/github-170-1175028.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/mysql-18-1174938.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/java-59-1174952.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/cakephp-3-1175050.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/html5-2474805-2056091.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-128/sass-13-1175092.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/webpack-1-1174980.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/visualstudio-1-1174964.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/django-11-1175036.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-128/mongodb-4-1175139.png" width="100"></td>
-  </tr>
-  <tr>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/asp-3-226071.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/python-2-226051.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/laravel-226015.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/typescript-1174965.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/symfony-3-1174988.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/swift-18-1174990.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/rubymine-1175004.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/ionic-4-1175016.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/pycharm-1175008.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/gradle-2-1174969.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/go-76-1175027.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-128/c-57-1175191.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/angular-3-226070.png" width="100"></td>
-    <td><img src="https://cdn.iconscout.com/icon/free/png-64/electron-67-1175035.png" width="100"></td>
-  </tr>
-</table>
+---
+
+### 👨‍💻 Sobre mim
+
+Sou desenvolvedor de software com mais de 5 anos de experiência profissional, atuando no desenvolvimento de aplicações Full Stack, sistemas backend e soluções de inteligência artificial.
+
+Minha experiência envolve desde a construção de APIs e aplicações web até a integração de modelos de linguagem, sistemas de recuperação de informações e automação de processos. Trabalho principalmente com Python, Django, Go, TypeScript, React e Next.js.
+
+- **AI Engineering:** Desenvolvimento de aplicações com LLMs, OpenAI, Claude, LangChain e LlamaIndex. Experiência com RAG, agentes de IA, embeddings, busca semântica e engenharia de prompts.
+- **Backend Engineering:** Desenvolvimento de APIs REST, serviços backend, integrações entre sistemas, autenticação, autorização e processamento de dados com Python, Django, Go e Node.js.
+- **Frontend Engineering:** Desenvolvimento de aplicações web com React, Next.js, TypeScript, Angular e Vue.js, com foco em interfaces responsivas e componentes reutilizáveis.
+- **Databases & Data:** Modelagem de dados, consultas SQL e integração com PostgreSQL, MySQL, MongoDB, Redis e SQLite.
+- **Cloud & DevOps:** Experiência com AWS, Docker, Kubernetes, CI/CD, automação de deploy e configuração de ambientes.
+- **Software Quality:** Testes unitários e de integração, debugging, revisão de código e práticas de desenvolvimento voltadas à manutenção e confiabilidade dos sistemas.
+
+Tenho experiência no desenvolvimento de aplicações para diferentes contextos de negócio, incluindo sistemas financeiros, logística, processos industriais, gestão comercial e soluções baseadas em IA.
+
+Meu trabalho envolve entender os requisitos técnicos e funcionais de cada projeto, estruturar a solução e implementar os componentes necessários para que diferentes tecnologias e serviços funcionem de forma integrada.
+
+---
+
+### 🧠 Technical Skills
+
+#### 🤖 AI Engineering & LLMs
+
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LlamaIndex-6B4EFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+</p>
+
+`LLMs` `RAG` `AI Agents` `Embeddings` `Semantic Search` `Prompt Engineering` `Vector Databases`
+
+#### ⚙️ Backend & Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,go,nodejs,express,php,java,cs,cpp&perline=9" />
+</p>
+
+`REST APIs` `Backend Services` `API Integration` `Authentication` `Authorization`
+
+#### 💻 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,angular,vue,html,css,tailwind,bootstrap&perline=10" />
+</p>
+
+`Responsive UI` `Reusable Components` `Redux`
+
+#### 🗄️ Databases & Data Management
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&perline=5" />
+</p>
+
+`Database Design` `SQL Optimization` `Data Processing` `Vector Search`
+
+#### ☁️ Cloud, DevOps & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,linux&perline=6" />
+</p>
+
+`CI/CD` `Deployment Automation` `Environment Configuration`
+
+#### 🧪 Testing & Software Quality
+
+`Unit Testing` `Integration Testing` `Debugging` `Code Reviews` `Error Handling`
